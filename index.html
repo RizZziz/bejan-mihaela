@@ -56,6 +56,13 @@
       {
         "@type": "PostalAddress",
         "addressLocality": "Ploiești",
+        "streetAddress": "Strada Vlad Țepeș 37",
+        "addressCountry": "RO"
+      },
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Ploiești",
+        "streetAddress": "Strada Romană nr. 35",
         "addressCountry": "RO"
       }
     ],
@@ -64,7 +71,94 @@
     "areaServed": ["București", "Ploiești", "România"]
   }
   </script>
+
+  <!-- Modern Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ========================================================
+       MODERN UI REFRESH (Injected)
+       ======================================================== */
+    :root {
+      --radius: 16px;
+      --shadow-sm: 0 4px 12px rgba(0,0,0,0.05);
+      --shadow-md: 0 8px 24px rgba(0,0,0,0.08);
+      --shadow-hover: 0 16px 40px rgba(0,0,0,0.12);
+    }
+    
+    body, h1, h2, h3, h4, h5, h6, p, a, li {
+      font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+
+    /* Hero Section Modernization */
+    #hero {
+      background-attachment: fixed;
+      position: relative;
+    }
+    
+    .hero-container {
+      z-index: 2;
+      position: relative;
+    }
+    .hero-container h1 {
+      font-weight: 800 !important;
+      letter-spacing: -1.5px;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    /* Modern Buttons */
+    .btn-get-started, .floating-whatsapp {
+      border-radius: 50px !important;
+      font-weight: 700;
+      padding: 14px 36px;
+      transition: all 0.3s ease !important;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15) !important;
+    }
+    .btn-get-started:hover, .floating-whatsapp:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2) !important;
+    }
+
+    /* Cards & Images - Rounded & Soft Shadows */
+    .icon-box, .portfolio-item {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md) !important;
+      transition: all 0.4s ease !important;
+      background: #fff;
+      overflow: hidden;
+      border: none !important;
+      margin-bottom: 30px;
+    }
+    .icon-box:hover, .portfolio-item:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-hover) !important;
+    }
+    
+    /* Images inside tabs and portfolio */
+    .tab-pane img, .portfolio-item img {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+    }
+    .portfolio-item img {
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+
+    /* Tabs Modernization */
+    .nav-tabs .nav-link {
+      border-radius: 50px !important;
+      margin-bottom: 10px;
+      border: 1px solid #eee !important;
+      transition: 0.3s;
+    }
+    .nav-tabs .nav-link.active {
+      box-shadow: var(--shadow-sm);
+      transform: scale(1.05);
+      font-weight: 600;
+    }
+  
+    </style>
 </head>
+
 
 
 <body>
@@ -89,25 +183,7 @@
 		  </li>
 		 </ul>
       </nav>
-	  <nav class="nav-menu">
-        <ul>
-          <li class="drop-down"><a href="#"><i class="bx bx-menu" style="color:#ff724a"></i></a>
-            <ul>
-				  <li class="active"><a href="#">Acasa</a></li>
-				  <li><a href="#about">Despre mine</a></li>
-				  <li><a href="#services">Indicații pentru pacienți</a></li>
-				  <li><a href="#portfolio">Tipuri de aparate dentare</a></li>
-				  <li><a href="#prices">Servicii si Tarife</a></li>
-				  <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
-				  <li>
-					<a href="https://wa.me/+40721272782?text=Buna+ziua%21+Sunt+interesat+de+un+aparat+dentar.+Cand+pot+programa+o+consultatie+in+Bucuresti+%2F+Ploiesti+%3F">
-						<img src="assets/img/whatsapp-logo.svg" alt="WhatsApp Icon" style="width: 24px; height: 24px; vertical-align: middle;"> Programeaza-te!
-					</a>
-				  </li>
-            </ul>
-          </li>
-		 </ul>
-      </nav><!-- .nav-menu -->
+	  
 	  
 	  <br>
     </div>
@@ -1256,6 +1332,7 @@
 
 
 	<!-- ======= Prices Section ======= -->
+    
     <section id="prices" class="prices">
       <div class="container" data-aos="fade-up">
 
@@ -1263,508 +1340,193 @@
 		  <h2>Servicii si tarife</h2>
 		</div>
 
+		<!-- Faza 1: Diagnostic -->
+		<div class="row mt-2 mb-3">
+		  <div class="col-12"><h3 style="color: #ff724a; font-weight: 700; font-size: 24px;">1. Consultație și Diagnostic (Partea inițială)</h3></div>
+		</div>
+		<div class="row" data-aos="fade-up" data-aos-delay="100">
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Consultație primară medic specialist<div class="price"><b>Pret: </b>200 lei</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Stabilirea planului de tratament<div class="price"><b>Pret: </b>200 lei</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Consultatie articulatie temporo-mandibulara<div class="price"><b>Pret: </b>200 lei</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Fotografii de diagnostic<div class="price"><b>Pret: </b>100 lei</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Modele de studiu<div class="price"><b>Pret: </b>80 lei</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Simulare Spark<div class="price"><b>Pret: </b>500 lei</div></h4></div>
+		  </div>
+		</div>
+
+		<!-- Faza 2: Aparate Fixe -->
+		<div class="row mt-4 mb-3">
+		  <div class="col-12"><h3 style="color: #ff724a; font-weight: 700; font-size: 24px;">2. Tratament Ortodontic Fix</h3></div>
+		</div>
 		<div class="row" data-aos="fade-up" data-aos-delay="200">
-		  <div class="col-md-6">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Consultație primară medic specialist<div class="price"><b>Pret: </b>200 lei</div>
-			  </h4>
-			</div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Aparat fix metalic clasic<div class="price"><b>Pret: </b>2800 lei / arcadă</div></h4></div>
 		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Aparat fix metalic auto-ligaturant<div class="price"><b>Pret: </b>3 200 lei / arcadă</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Aparat fix safir<div class="price"><b>Pret: </b>3800 lei / arcadă</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Aparat fix ceramic auto-ligaturant<div class="price"><b>Pret: </b>4 000 lei / arcadă</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Aparat fix metalic auriu iconix<div class="price"><b>Pret: </b>3 200 lei / arcadă</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Aparat fix ceramic <div class="price"><b>Pret: </b>4 000 lei / arcadă</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Aparat metalic Damon  <div class="price"><b>Pret: </b>4 000 lei / arcadă</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Aparat estetic Damon<div class="price"><b>Pret: </b>5 000 lei / arcadă</div></h4></div>
+		  </div>
+		</div>
 
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Stabilirea planului de tratament<div class="price"><b>Pret: </b>200 lei</div>
-			  </h4>
-			</div>
+		<!-- Faza 3: Gutiere/Alignere -->
+		<div class="row mt-4 mb-3">
+		  <div class="col-12"><h3 style="color: #ff724a; font-weight: 700; font-size: 24px;">3. Tratament cu Gutiere / Alignere (Invizibile)</h3></div>
+		</div>
+		<div class="row" data-aos="fade-up" data-aos-delay="300">
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Tratament cu gutiere Spark 10<div class="price"><b>Pret: </b>5000 lei / arcada</div></h4></div>
 		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Tratament cu gutiere Spark 20<div class="price"><b>Pret: </b>7000 lei / arcada</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Tratament cu gutiere Spark Advance<div class="price"><b>Pret: </b>10 000 lei / arcada</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Tratament cu alignere (Alte tipuri)<div class="price"><b>Pret: </b>4 000-10 000 lei / arcadă</div></h4></div>
+		  </div>
+		</div>
 
-		   <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Consultatie articulatie temporo-mandibulara<div class="price"><b>Pret: </b>200 lei</div>
-			  </h4>
-			</div>
-		   </div>
+		<!-- Faza 4: Aparate Mobile & Dispozitive -->
+		<div class="row mt-4 mb-3">
+		  <div class="col-12"><h3 style="color: #ff724a; font-weight: 700; font-size: 24px;">4. Aparate Mobile, Controale și Auxiliare</h3></div>
+		</div>
+		<div class="row" data-aos="fade-up" data-aos-delay="400">
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Aparat mobilizabil <div class="price"><b>Pret: </b>1 400 lei / arcadă</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Control aparat mobil <div class="price"><b>Pret: </b> 100 lei (1 arcadă) / 150 lei (2 arcade)</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Adaptare Splint<div class="price"><b>Pret: </b>50 lei</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Disjunctor<div class="price"><b>Pret: </b>1 700 lei</div></h4></div>
+		  </div>
+		  <div class="col-md-6 mb-4">
+		  	<div class="icon-box"><i class="bi bi-briefcase"></i><h4>Arc transpalatinal <div class="price"><b>Pret: </b>600 lei</div></h4></div>
+		  </div>
+		</div>
 
-
-		   <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-		   	  <i class="bi bi-briefcase"></i>
-		   	  <h4>Fotografii de diagnostic<div class="price"><b>Pret: </b>100 lei</div>
-		   	  </h4>
-		   	</div>
-		    </div>
-
-		   <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-		   	  <i class="bi bi-briefcase"></i>
-		   	  <h4>Modele de studiu<div class="price"><b>Pret: </b>80 lei</div>
-		   	  </h4>
-		   	</div>
-		    </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Aparat fix metalic clasic<div class="price"><b>Pret: </b>2800 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Aparat fix metalic auto-ligaturant<div class="price"><b>Pret: </b>3 200 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Aparat fix safir<div class="price"><b>Pret: </b>3800 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Aparat fix ceramic auto-ligaturant<div class="price"><b>Pret: </b>4 000 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Aparat fix metalic auriu iconix<div class="price"><b>Pret: </b>3 200 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Aparat fix ceramic <div class="price"><b>Pret: </b>4 000 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-
-
-
-
-
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Aparat metalic Damon  <div class="price"><b>Pret: </b>4 000 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Aparat estetic Damon<div class="price"><b>Pret: </b>5 000 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Aparat mobilizabil <div class="price"><b>Pret: </b>1 400 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Control aparat mobil <div class="price"><b>Pret: </b> 100 lei / 1 arcada<br>150 lei / 2 arcade</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Simulare Spark<div class="price"><b>Pret: </b>500 lei</div>
-			  </h4>
-			</div>
-		  </div>
-
-		 <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Tratament cu gutiere Spark 10<div class="price"><b>Pret: </b>5000 lei / arcada</div>
-			  </h4>
-			</div>
-		  </div>
-
-		 <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Tratament cu gutiere Spark 20<div class="price"><b>Pret: </b>7000 lei / arcada</div>
-			  </h4>
-			</div>
-		  </div>
-
-		 <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Tratament cu gutiere Spark Advance<div class="price"><b>Pret: </b>10 000 lei / arcada</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Tratament cu alignere <div class="price"><b>Pret: </b>4 000-10 000 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Adaptare Splint<div class="price"><b>Pret: </b>50 lei</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Disjunctor             <div class="price"><b>Pret: </b>1 700 lei</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Arc transpalatinal <div class="price"><b>Pret: </b>600 lei</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Dispozitive Nance   <div class="price"><b>Pret: </b>600 lei</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Mască facială Delaire <div class="price"><b>Pret: </b>500 lei</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Dispozitive de mezializare/distalizare<div class="price"><b>Pret: </b>1 600 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Sistem Benefit <div class="price"><b>Pret: </b>5 000 lei</div>
-			  </h4>
-			</div>
-
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Lip bumper <div class="price"><b>Pret: </b>600 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Trainer <div class="price"><b>Pret: </b>800 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Menținător de spațiu<div class="price"><b>Pret: </b>500 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Mini-implant ortodontic<div class="price"><b>Pret: </b>600 lei</div>
-			  </h4>
-			</div>
-		  </div>
-
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Control aparat fix<div class="price"><b>Pret: </b>100 lei / arcadă</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Control aparat fix<div class="price"><b>Pret: </b>200 lei / 2 arcade</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Control lunar aparat fix (pacienti externi)<div class="price"><b>Pret: </b>250 lei / 2 arcade</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Control disjunctor<div class="price"><b>Pret: </b>50 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Recolare bracket<div class="price"><b>Pret: </b>50 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Înlocuire bracket metalic<div class="price"><b>Pret: </b>80 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Înlocuire bracket fizionomic<div class="price"><b>Pret: </b>150 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Înlocuire inel<div class="price"><b>Pret: </b>80 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Recimentare inel<div class="price"><b>Pret: </b>50 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Îndepărtare aparat fix / arcada<div class="price"><b>Pret: </b>300 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Indepartare aparat fix la cerere / arcada<div class="price"><b>Pret: </b>400 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Gutiera de contentie<div class="price"><b>Pret: </b>300 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Contentie fixa (retainer)<div class="price"><b>Pret: </b>200 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Igienizare dupa indepartarea aparatelor<div class="price"><b>Pret: </b>200 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Schimbare gutiera de contentie<div class="price"><b>Pret: </b>200 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Gutieră de corecție<div class="price"><b>Pret: </b>350 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Reparație aparat mobil/funcțional<div class="price"><b>Pret: </b>100-400 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Schimbare arc deteriorat/ fracturat<div class="price"><b>Pret: </b>50 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Schimbare arc fizionomic (la cererea pacientului)<div class="price"><b>Pret: </b>100 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Profilaxie bracket-uri<div class="price"><b>Pret: </b>250 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Tratament antiinflamator gingival/sedinta<div class="price"><b>Pret: </b>100 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Inregistrare arc facial<div class="price"><b>Pret: </b>500 lei</div>
-			  </h4>
-			</div>
-		  </div>
-		  <div class="col-md-6 mt-4 mt-md-0">
-		  	<div class="icon-box">
-			  <i class="bi bi-briefcase"></i>
-			  <h4>Gutiera de stabilizare mandibulara (Splint ATM)<div class="price"><b>Pret: </b>1 500 lei</div>
-			  </h4>
-			</div>
-		  </div>
-        </div>
-
-		<p><span>&#42;</span>Tratamentele sunt servicii, nu produse. Tarifele pot fi individualizate pentru
-		fiecare plan de tratament, în functie de situatia clinica particulară a fiecarui pacient.</p>
+      </div>
     </section><!-- End Prices Section -->
 
-    <!-- ======= Contact Section ======= -->
+        <!-- ======= Contact Section ======= -->
     <section id="contact" class="contact">
       <div class="container" data-aos="fade-up">
 
 		<div class=" section-title">
-            <h2>  Contact   </h2>
-      </div>
+            <h2>Contact</h2>
+        </div>
 
-	<div class="row">
-
-        <div class="col-lg-6">
-
+	    <div class="row">
+          <div class="col-lg-12">
 			  <div class="row">
-				<div class="col-md-4">
-				  <div class="info-box">
-					<i class="bx bx-map"></i>
-					<h3>Adresa Bucuresti</h3>
-					<p>Str. Giaccomo Puccini, nr. 8A, etaj 3, Bucuresti</p>
+				<div class="col-md-4 col-sm-6 mb-4">
+				  <div class="info-box h-100 p-4" style="border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-align: center; background: #fff;">
+					<i class="bx bx-map" style="font-size: 32px; color: #ff724a; margin-bottom: 15px; display: inline-block;"></i>
+					<h3>Adresa București</h3>
+					<p>Str. Giaccomo Puccini, nr. 8A, etaj 3</p>
 				  </div>
 				</div>
-				<div class="col-md-4">
-				  <div class="info-box">
-					<i class="bx bx-map"></i>
-					<h3>Adresa Ploiesti</h3>
-					<p>Strada Vlad Țepeș 37, Ploiești</p>
+				<div class="col-md-4 col-sm-6 mb-4">
+				  <div class="info-box h-100 p-4" style="border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-align: center; background: #fff;">
+					<i class="bx bx-map" style="font-size: 32px; color: #ff724a; margin-bottom: 15px; display: inline-block;"></i>
+					<h3>Adresa Ploiești (1)</h3>
+					<p>Strada Vlad Țepeș 37</p>
 				  </div>
 				</div>
-				<div class="col-md-4">
-				  <div class="info-box">
-					<i class="bx bx-envelope"></i>
+				<div class="col-md-4 col-sm-6 mb-4">
+				  <div class="info-box h-100 p-4" style="border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-align: center; background: #fff;">
+					<i class="bx bx-map" style="font-size: 32px; color: #ff724a; margin-bottom: 15px; display: inline-block;"></i>
+					<h3>Adresa Ploiești (2)</h3>
+					<p>Strada Romană nr. 35</p>
+				  </div>
+				</div>
+				<div class="col-md-3 col-sm-6 mb-4">
+				  <div class="info-box h-100 p-4" style="border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-align: center; background: #fff;">
+					<i class="bx bx-envelope" style="font-size: 32px; color: #ff724a; margin-bottom: 15px; display: inline-block;"></i>
 					<h3>Email</h3>
 					<p>mihaela.bej@yahoo.com</p>
 				  </div>
 				</div>
-				<div class="col-md-4">
-				  <div class="info-box mt-2">
-					<i class="bx bx-phone-call"></i>
+				<div class="col-md-3 col-sm-6 mb-4">
+				  <div class="info-box h-100 p-4" style="border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-align: center; background: #fff;">
+					<i class="bx bx-phone-call" style="font-size: 32px; color: #ff724a; margin-bottom: 15px; display: inline-block;"></i>
 					<h3>Telefon</h3>
 					<p>0721.272.782</p>
 				  </div>
 				</div>
-				<div class="col-md-4">
-				  <div class="info-box mt-2">
-					 <a href="https://www.instagram.com/dr.mihaelabej/" class="instagram"><i class="bx bxl-instagram"></i></a>
-					 <a href="https://www.instagram.com/dr.mihaelabej/" class="instagram"><h3>Instagram</h3></a>
-					 <br>
+				<div class="col-md-3 col-sm-6 mb-4">
+				  <div class="info-box h-100 p-4" style="border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-align: center; background: #fff;">
+					<a href="https://www.instagram.com/dr.mihaelabej/" class="instagram" style="display:block; margin-bottom: 5px;"><i class="bx bxl-instagram" style="color: #ff724a; font-size: 32px;"></i></a>
+					<h3>Instagram</h3>
+					<p>@dr.mihaelabej</p>
 				  </div>
 				</div>
-				<div class="col-md-4">
-				  <div class="info-box mt-2">
-					<a href="https://www.facebook.com/mihaelutza.mihaela.96/" class="facebook"><i class="bx bxl-facebook"></i></a>
-					<a href="https://www.facebook.com/mihaelutza.mihaela.96/" class="facebook"><h3>Facebook</h3></a>
-					<br>
-				  </div>
-				</div>
-				<div class="col-md-4">
-				  <div class="info-box mt-2">
-					<a href="https://wa.me/+40721272782?text=Buna+ziua%21+Sunt+interesat+de+un+aparat+dentar.+Cand+pot+programa+o+consultatie+in+Bucuresti+%2F+Ploiesti+%3F" class="whatsupp"><i class="bx bxl-whatsapp"></i></a>
-					<a href="https://wa.me/+40721272782?text=Buna+ziua%21+Sunt+interesat+de+un+aparat+dentar.+Cand+pot+programa+o+consultatie+in+Bucuresti+%2F+Ploiesti+%3F" class="whatsapp"><h3>Whatsapp</h3></a>
-					<br>
+				<div class="col-md-3 col-sm-6 mb-4">
+				  <div class="info-box h-100 p-4" style="border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-align: center; background: #fff;">
+					<a href="https://www.facebook.com/mihaelutza.mihaela.96/" class="facebook" style="display:block; margin-bottom: 5px;"><i class="bx bxl-facebook" style="color: #ff724a; font-size: 32px;"></i></a>
+					<h3>Facebook</h3>
+					<p>Mihaela Bejan</p>
 				  </div>
 				</div>
 			  </div>
+          </div>
         </div>
-		 
-		<div class="col-lg-3 mt-4 mt-lg-0">
-			<div style="max-width:100%;list-style:none; transition: none;overflow:hidden;width:1200px;height:350px;">
-				<div id="mymap-canvas-buc" style="height:100%; width:100%;max-width:100%;">
-					<iframe style="height:100%;width:100%;border:0;" frameborder="0" src="https://www.google.com/maps/embed/v1/place?q=Str.+Giaccomo+Puccini,+nr.+8A,+Bucuresti&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe>
-				</div>
-				<a class="googlemaps-html" rel="nofollow" href="https://www.embed-map.com" id="authorizemaps-data-buc">https://www.embed-map.com</a>
+		
+		<!-- Maps Section -->
+		<div class="row mt-3">
+		  <div class="col-lg-4 col-md-12 mb-4">
+		    <h4 style="text-align:center; font-size: 16px; font-weight: 600; margin-bottom: 15px;">Locație București</h4>
+			<div style="width:100%; height:300px; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.08);">
+				<iframe style="height:100%;width:100%;border:0;" frameborder="0" src="https://www.google.com/maps/embed/v1/place?q=Str.+Giaccomo+Puccini,+nr.+8A,+Bucuresti&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe>
 			</div>
-		</div>
-		<div class="col-lg-3 mt-4 mt-lg-0">
-			<div style="max-width:100%;list-style:none; transition: none;overflow:hidden;width:1200px;height:350px;">
-				<div id="mymap-canvas-ploiesti" style="height:100%; width:100%;max-width:100%;">
-					<iframe style="height:100%;width:100%;border:0;" frameborder="0" src="https://www.google.com/maps/embed/v1/place?q=place_id:ChIJd-s16Y9JskAR3mM2mqhg6bU&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe>
-				</div>
-				<a class="googlemaps-html" rel="nofollow" href="https://www.embed-map.com" id="authorizemaps-data-ploiesti">https://www.embed-map.com</a>
+		  </div>
+		  <div class="col-lg-4 col-md-12 mb-4">
+		    <h4 style="text-align:center; font-size: 16px; font-weight: 600; margin-bottom: 15px;">Locație Ploiești (Vlad Țepeș)</h4>
+			<div style="width:100%; height:300px; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.08);">
+				<iframe style="height:100%;width:100%;border:0;" frameborder="0" src="https://www.google.com/maps/embed/v1/place?q=place_id:ChIJd-s16Y9JskAR3mM2mqhg6bU&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe>
 			</div>
+		  </div>
+		  <div class="col-lg-4 col-md-12 mb-4">
+		    <h4 style="text-align:center; font-size: 16px; font-weight: 600; margin-bottom: 15px;">Locație Ploiești (Romană)</h4>
+			<div style="width:100%; height:300px; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.08);">
+				<iframe style="height:100%;width:100%;border:0;" frameborder="0" src="https://www.google.com/maps/embed/v1/place?q=Strada+Romana+nr.+35,+Ploiesti&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe>
+			</div>
+		  </div>
 		</div>
-    </div>
-	
+
+      </div>
     </section><!-- End Contact Section -->
 
   </main><!-- End #main -->
@@ -1778,8 +1540,7 @@
           <div class="col-lg-3 col-md-6">
             <div class="footer-info">
               <h3>Dr Mihaela Bejan</h3>
-              <p>Str. Giaccomo Puccini, nr. 8A, etaj 3
-                <br>Bucuresti, Romania<br><br>
+              <p><strong>București:</strong> Str. Giaccomo Puccini, nr. 8A, etaj 3<br><strong>Ploiești:</strong> Str. Vlad Țepeș 37 & Str. Romană nr. 35<br><br>
                 <strong>Telefon:</strong> 0721.272.782<br>
                 <strong>Email:</strong> mihaela.bej@yahoo.com<br>
               </p>
@@ -1859,6 +1620,35 @@
     .floating-whatsapp:hover {
       transform: scale(1.1);
     }
+  
+    /* Fix for mobile menu (settings button) overflow and appearance */
+    .bx-menu {
+      font-size: 36px !important;
+      line-height: 1 !important;
+    }
+    
+    @media (max-width: 991px) {
+      .nav-menu > ul > li.drop-down > ul {
+        right: 0 !important;
+        left: auto !important;
+        width: 280px;
+        max-width: 90vw;
+      }
+      .nav-menu > ul > li.drop-down > ul a {
+        white-space: normal !important; /* allows text to wrap instead of pushing off screen */
+        word-wrap: break-word;
+      }
+      /* Hide the second nav on desktop properly */
+      .nav-menu:not(.d-lg-block) {
+        display: block;
+      }
+    }
+    @media (min-width: 992px) {
+      .nav-menu:not(.d-none) { /* The one without d-none is the mobile one */
+        display: none !important;
+      }
+    }
+
   </style>
 
 </body>
