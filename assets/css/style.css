@@ -6,9 +6,8 @@
 # General
 --------------------------------------------------------------*/
 body {
-  font-family: "Open Sans", sans-serif;
-  color: #444444;
-  font-display: swap;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #334155;
 }
 
 a {
@@ -21,8 +20,7 @@ a:hover {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: "Raleway", sans-serif;
-  font-display: swap;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 /*--------------------------------------------------------------
@@ -159,7 +157,7 @@ h1, h2, h3, h4, h5, h6 {
   margin: 0;
   padding: 0;
   line-height: 1;
-  font-weight: 2000;
+  font-weight: 800;
   letter-spacing: 2px;
 }
 
@@ -169,6 +167,7 @@ h1, h2, h3, h4, h5, h6 {
 
 #header .logo img {
   max-height: 80px;
+  width: auto;
 }
 
 @media (max-width: 992px) {
@@ -218,14 +217,13 @@ h1, h2, h3, h4, h5, h6 {
 .nav-menu a {
   display: block;
   position: relative;
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(255, 255, 255, 0.85);
   transition: 0.3s;
   font-size: 14px;
-  font-family: "Open Sans", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   text-transform: uppercase;
   font-weight: 600;
   padding: 0 3px;
-  font-display: swap;
 }
 
 .nav-menu > ul > li > a:before {
@@ -288,10 +286,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .nav-menu .drop-down > a:after {
-  content: "\ea99";
-  font-family: IcoFont;
+  content: "\25BE";
   padding-left: 5px;
-  font-display: swap;
 }
 
 .nav-menu .drop-down .drop-down ul {
@@ -310,11 +306,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .nav-menu .drop-down .drop-down > a:after {
-  content: "\eaa0";
-  font-family: IcoFont;
+  content: "\25B8";
   position: absolute;
   right: 15px;
-  font-display: swap;
 }
 
 @media (max-width: 1366px) {
@@ -416,12 +410,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .mobile-nav .drop-down > a:after {
-  content: "\ea99";
-  font-family: IcoFont;
+  content: "\25BE";
   padding-left: 10px;
   position: absolute;
   right: 15px;
-  font-display: swap;
 }
 
 .mobile-nav .active.drop-down > a:after {
@@ -474,6 +466,10 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
   height: 100vh;
   background: url("../img/hero-bg.jpg") top center;
+  background-image: image-set(
+    url("../img/hero-bg.webp") type("image/webp"),
+    url("../img/hero-bg.jpg") type("image/jpeg")
+  );
   background-size: cover;
   position: relative;
   padding: 0;
@@ -518,9 +514,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 #hero .btn-get-started {
-  font-family: "Open Sans", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   text-transform: uppercase;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 14px;
   display: inline-block;
   padding: 10px 35px 10px 35px;
@@ -529,7 +525,6 @@ h1, h2, h3, h4, h5, h6 {
   color: #fff;
   background: #ff4d00;
   border: 2px solid #ff4d00;
-  font-display: swap;
 }
 
 #hero .btn-get-started:hover {
@@ -582,7 +577,11 @@ h1, h2, h3, h4, h5, h6 {
 --------------------------------------------------------------*/
 .diploma {
   padding: 80px 0;
-  background: url("../img/testimonials-bg.jpg") no-repeat;
+  background: url("../img/about-boxes-bg.jpg") no-repeat;
+  background-image: image-set(
+    url("../img/about-boxes-bg.webp") type("image/webp"),
+    url("../img/about-boxes-bg.jpg") type("image/jpeg")
+  );
   background-position: center center;
   background-size: cover;
   position: relative;
@@ -688,13 +687,12 @@ section {
   font-size: 14px;
   font-weight: 500;
   padding: 0;
-  line-height: 1px;
+  line-height: 1.3;
   margin: 0 0 5px 0;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: #ffbd31;
-  font-family: "Poppins", sans-serif;
-  font-display: swap;
+  font-family: "Plus Jakarta Sans", sans-serif;
 }
 
 .section-title h2::after {
@@ -708,14 +706,12 @@ section {
 
 .section-title p {
   margin: 0;
-  margin: 0;
   font-size: 36px;
   font-weight: 700;
   text-transform: uppercase;
-  font-family: "Poppins", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   color: #263d4d;
-  font-display: swap;
-}portfolio
+}
 
 /*--------------------------------------------------------------
 # About
@@ -749,11 +745,10 @@ section {
 .about .count-box p {
   padding: 5px 0 0 0;
   margin: 0 0 0 60px;
-  font-family: "Raleway", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-weight: 600;
   font-size: 14px;
   color: #2e4b5e;
-  font-display: swap;
 }
 
 .about .count-box a {
@@ -762,9 +757,8 @@ section {
   margin-top: 20px;
   color: #2e4b5e;
   font-size: 15px;
-  font-family: "Poppins", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   transition: ease-in-out 0.3s;
-  font-display: swap;
 }
 
 .about .count-box a:hover {
@@ -1022,11 +1016,11 @@ section {
 }
 
 .features .nav-link {
-  border: 1px #b5ccdb;
+  border: 1px solid #b5ccdb;
   padding: 15px;
   transition: 0.3s;
   color: #15222b;
-  border-radius: 2;
+  border-radius: 2px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1219,7 +1213,11 @@ section {
 --------------------------------------------------------------*/
 .testimonials {
   padding: 80px 0;
-  background: url("../img/testimonials-bg.jpg") no-repeat;
+  background: url("../img/about-boxes-bg.jpg") no-repeat;
+  background-image: image-set(
+    url("../img/about-boxes-bg.webp") type("image/webp"),
+    url("../img/about-boxes-bg.jpg") type("image/jpeg")
+  );
   background-position: center center;
   background-size: cover;
   position: relative;
@@ -1507,26 +1505,14 @@ section {
   line-height: 24px;
   font-size: 14px;
 }
-.prices p {
-  margin-left: 35px;
-  line-height: 12px;
-  font-size: 12px;
-  color: #FF0000;
-}
-
 .prices .icon-box:hover h4 {
   color: #ff4d00;
   text-align: center;
 }
 
 .prices .icon-box:hover .price {
-  display: block;
   color: #ff4d00;
   text-align: center;
-}
-
-.prices .price {
-  display: none;
 }
 
 /*--------------------------------------------------------------
@@ -1918,9 +1904,8 @@ section {
   font-size: 14px;
   line-height: 24px;
   margin-bottom: 0;
-  font-family: "Raleway", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   color: #fff;
-  font-display: swap;
 }
 
 #footer .footer-top .social-links a {
@@ -2037,4 +2022,495 @@ section {
 
 #footer .credits a {
   transition: 0.3s;
+}
+
+/* ========================================================
+   CONSOLIDATED MODERN UI, ACCESSIBILITY & FAQ STYLES
+   ======================================================== */
+:root {
+  --radius: 16px;
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 16px 40px rgba(0, 0, 0, 0.12);
+  --accent: #ff724a;
+  --accent-dark: #ff4d00;
+}
+
+body, h1, h2, h3, h4, h5, h6, p, a, li, button, summary {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: #fafcff;
+  color: #334155;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #0f172a;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+/* Accessibility: Skip Link & Focus Indicators */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link:focus-visible {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100000;
+  background: #0f172a;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+:where(a:any-link, button, summary):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Mobile Nav Toggle - Visible over both dark hero and light sections */
+.mobile-nav-toggle {
+  position: fixed;
+  right: 16px;
+  top: 16px;
+  z-index: 9998;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.88);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+
+.mobile-nav-toggle i {
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+}
+
+/* Hero Section Modernization */
+#hero .hero-container {
+  z-index: 2;
+  padding: 0 20px;
+}
+
+#hero h1 {
+  font-weight: 800;
+  letter-spacing: -1px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  color: #fff;
+}
+
+#hero .hero-role {
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #f1f5f9;
+  margin-top: 12px;
+}
+
+#hero .hero-tagline {
+  color: #e2e8f0;
+  max-width: 760px;
+  margin: 14px auto 34px auto;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+#hero.hero-subpage {
+  height: auto;
+  min-height: 52vh;
+  padding: 130px 0 70px 0 !important;
+}
+
+#hero.hero-subpage .hero-container {
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  #hero .hero-role {
+    font-size: 18px;
+  }
+  #hero .hero-tagline {
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+}
+
+/* Modern Buttons */
+.btn-get-started,
+.floating-whatsapp {
+  border-radius: 50px !important;
+  font-weight: 700;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+.btn-get-started {
+  padding: 14px 32px !important;
+}
+
+.btn-get-started-outline {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-color: #fff !important;
+  color: #fff !important;
+}
+
+.btn-get-started-outline:hover {
+  background: #fff !important;
+  color: #0f172a !important;
+}
+
+.btn-get-started:hover,
+.floating-whatsapp:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Floating WhatsApp Button */
+.floating-whatsapp {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  width: 58px;
+  height: 58px;
+  background-color: #25d366;
+  color: #fff;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Cards & Images - Rounded & Soft Shadows */
+.icon-box,
+.portfolio-item,
+.info-box {
+  border-radius: 24px !important;
+  border: 1px solid rgba(0, 0, 0, 0.04) !important;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.08) !important;
+  background: #ffffff;
+  padding: 30px !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.icon-box:hover,
+.portfolio-item:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover) !important;
+}
+
+.icon-box h4 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.tab-pane img,
+.portfolio-item img {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.portfolio-item img {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+/* Diplomas Section Headings */
+.diploma .container {
+  position: relative;
+  z-index: 2;
+}
+
+.diploma h2 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.diploma .diploma-item h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 10px 0;
+}
+
+.diploma .diploma-item .diploma-lecturer {
+  font-style: normal;
+  font-weight: 600;
+  color: #ffd5c7;
+  margin-bottom: 6px;
+}
+
+/* Tabs Modernization */
+.nav-tabs {
+  display: flex;
+  flex-wrap: wrap !important;
+  border-bottom: 0;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.nav-tabs .nav-item {
+  margin-bottom: 0;
+}
+
+.nav-tabs .nav-link {
+  border: 1px solid #e2e8f0 !important;
+  background: #fff;
+  color: #475569;
+  padding: 10px 20px !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 50px !important;
+  white-space: normal !important;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.nav-tabs .nav-link p {
+  margin: 0;
+}
+
+.nav-tabs .nav-link:hover {
+  background: #f8fafc;
+}
+
+.nav-tabs .nav-link.active {
+  background: var(--accent) !important;
+  color: #fff !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 4px 12px rgba(255, 114, 74, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Portfolio Filter Buttons (Keyboard Accessible) */
+.portfolio #portfolio-flters li {
+  background: transparent;
+  padding: 0;
+  margin: 0 4px 10px 4px;
+}
+
+.portfolio #portfolio-flters li:hover,
+.portfolio #portfolio-flters li.filter-active {
+  background: transparent;
+}
+
+.portfolio #portfolio-flters button {
+  cursor: pointer;
+  display: inline-block;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #334155;
+  background: #e5edf3;
+  border: 0;
+  border-radius: 50px;
+  transition: all 0.25s ease;
+}
+
+.portfolio #portfolio-flters button:hover,
+.portfolio #portfolio-flters button.filter-active {
+  color: #fff;
+  background: #ff4a17;
+}
+
+/* Price Pill */
+.price {
+  font-size: 16px;
+  color: #d9481f;
+  font-weight: 700;
+  background: #fff1ed;
+  padding: 8px 16px;
+  border-radius: 50px;
+  display: inline-block;
+  margin-top: 12px;
+}
+
+/* Sections & Titles */
+section {
+  padding: 72px 0;
+}
+
+.section-title {
+  text-align: center;
+  padding-bottom: 36px;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  position: relative;
+  padding-bottom: 18px;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+  text-transform: none;
+  font-weight: 800;
+}
+
+.section-title h2::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: var(--accent);
+  bottom: 0;
+  left: calc(50% - 30px);
+  margin: 0;
+  border-radius: 10px;
+}
+
+.section-title p.section-subtitle {
+  font-size: 17px;
+  font-weight: 400;
+  text-transform: none;
+  color: #475569;
+  max-width: 720px;
+  margin: 14px auto 0 auto;
+}
+
+/* Native Accessible FAQ Accordion (<details>/<summary>) */
+.faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-list details {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 18px 24px;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-list details[open] {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+}
+
+.faq-list summary {
+  list-style: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 18px;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary::after {
+  content: "+";
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fff1ed;
+  color: var(--accent-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.faq-list details[open] > summary::after {
+  content: "\2212";
+  background: var(--accent);
+  color: #fff;
+}
+
+.faq-list .faq-answer {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #f1f5f9;
+  color: #334155;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.faq-list .faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
+/* Contact & Location Links */
+.contact .info-box a.location-more-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  color: #d9481f;
+}
+
+.contact .info-box a.contact-link {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.contact .info-box a.contact-link:hover {
+  color: var(--accent-dark);
+}
+
+.map-frame-wrap {
+  width: 100%;
+  height: 300px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.map-frame-wrap iframe {
+  height: 100%;
+  width: 100%;
+  border: 0;
+}
+
+#footer .footer-top .footer-info h3 {
+  color: #fff;
+}
+
+#footer .footer-top .footer-info a {
+  color: #ffd5c7;
+}
+
+#footer .footer-top .footer-info a:hover {
+  color: #fff;
 }

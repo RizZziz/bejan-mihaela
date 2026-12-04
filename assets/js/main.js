@@ -7,8 +7,16 @@
 !(function($) {
   "use strict";
 
+  function onWindowLoad(fn) {
+    if (document.readyState === 'complete') {
+      fn();
+    } else {
+      $(window).on('load', fn);
+    }
+  }
+
   // Preloader
-  $(window).on('load', function() {
+  onWindowLoad(function() {
     if ($('#preloader').length) {
       $('#preloader').delay(100).fadeOut('slow', function() {
         $(this).remove();
@@ -29,7 +37,7 @@
 
         var scrollto = target.offset().top - scrolltoOffset;
 
-        if ($(this).attr("href") == '#header') {
+        if ($(this).attr("href") == '#header' || $(this).attr("href") == '#hero') {
           scrollto = 0;
         }
 
@@ -44,7 +52,8 @@
 
         if ($('body').hasClass('mobile-nav-active')) {
           $('body').removeClass('mobile-nav-active');
-          $('.mobile-nav-toggle i').toggleClass('icofont-navigation-menu icofont-close');
+          $('.mobile-nav-toggle').attr('aria-expanded', 'false');
+          $('.mobile-nav-toggle i').toggleClass('bx-menu bx-x');
           $('.mobile-nav-overly').fadeOut();
         }
         return false;
@@ -71,12 +80,14 @@
       class: 'mobile-nav d-lg-none'
     });
     $('body').append($mobile_nav);
-    $('body').prepend('<button type="button" class="mobile-nav-toggle d-lg-none"><i class="icofont-navigation-menu"></i></button>');
+    $('body').prepend('<button type="button" class="mobile-nav-toggle d-lg-none" aria-label="Meniu de navigare" aria-expanded="false"><i class="bx bx-menu" aria-hidden="true"></i></button>');
     $('body').append('<div class="mobile-nav-overly"></div>');
 
     $(document).on('click', '.mobile-nav-toggle', function(e) {
       $('body').toggleClass('mobile-nav-active');
-      $('.mobile-nav-toggle i').toggleClass('icofont-navigation-menu icofont-close');
+      var isOpen = $('body').hasClass('mobile-nav-active');
+      $('.mobile-nav-toggle').attr('aria-expanded', isOpen ? 'true' : 'false');
+      $('.mobile-nav-toggle i').toggleClass('bx-menu bx-x');
       $('.mobile-nav-overly').toggle();
     });
 
@@ -91,7 +102,8 @@
       if (!container.is(e.target) && container.has(e.target).length === 0) {
         if ($('body').hasClass('mobile-nav-active')) {
           $('body').removeClass('mobile-nav-active');
-          $('.mobile-nav-toggle i').toggleClass('icofont-navigation-menu icofont-close');
+          $('.mobile-nav-toggle').attr('aria-expanded', 'false');
+          $('.mobile-nav-toggle i').toggleClass('bx-menu bx-x');
           $('.mobile-nav-overly').fadeOut();
         }
       }
@@ -152,62 +164,80 @@
     return false;
   });
 
-  // jQuery counterUp
-  $('[data-toggle="counter-up"]').counterUp({
-    delay: 10,
-    time: 1000
-  });
-
-  // Testimonials carousel (uses the Owl Carousel library)
-  $(".testimonials-carousel").owlCarousel({
-    autoplay: true,
-    dots: true,
-    loop: true,
-    items: 1
-  });
-
-  // Porfolio isotope and filter
-  $(window).on('load', function() {
-    var portfolioIsotope = $('.portfolio-container').isotope({
-      itemSelector: '.portfolio-item'
-    });
-	
-	portfolioIsotope.isotope({
-	  filter: '.filter-mobil'
-	});
-
-    $('#portfolio-flters li').on('click', function() {
-      $("#portfolio-flters li").removeClass('filter-active');
-      $(this).addClass('filter-active');
-
-      portfolioIsotope.isotope({
-        filter: $(this).data('filter')
-      });
-      aos_init();
-    });
-
-    // Initiate venobox (lightbox feature used in portofilo)
-    $(document).ready(function() {
-      $('.venobox').venobox();
-    });
-  });
-
-  // Portfolio details carousel
-  $(".portfolio-details-carousel").owlCarousel({
-    autoplay: true,
-    dots: true,
-    loop: true,
-    items: 1
-  });
-
-  // Init AOS
-  function aos_init() {
-    AOS.init({
-      duration: 1000,
-      once: true
+  // jQuery counterUp (guarded)
+  if ($.fn.counterUp && $('[data-toggle="counter-up"]').length) {
+    $('[data-toggle="counter-up"]').counterUp({
+      delay: 10,
+      time: 1000
     });
   }
-  $(window).on('load', function() {
+
+  // Testimonials / Diplomas carousel (uses the Owl Carousel library)
+  if ($.fn.owlCarousel && $(".testimonials-carousel").length) {
+    $(".testimonials-carousel").owlCarousel({
+      autoplay: true,
+      dots: true,
+      loop: true,
+      items: 1
+    });
+  }
+
+  // Portfolio isotope and filter (guarded + lazy image relayout)
+  onWindowLoad(function() {
+    if ($.fn.isotope && $('.portfolio-container').length) {
+      var portfolioIsotope = $('.portfolio-container').isotope({
+        itemSelector: '.portfolio-item'
+      });
+
+      portfolioIsotope.isotope({
+        filter: '.filter-mobil'
+      });
+
+      $('#portfolio-flters').on('click', 'button, li[data-filter]', function() {
+        var $btn = $(this);
+        var filterValue = $btn.data('filter');
+        if (!filterValue) return;
+
+        $('#portfolio-flters button, #portfolio-flters li').removeClass('filter-active').attr('aria-pressed', 'false');
+        $btn.addClass('filter-active').attr('aria-pressed', 'true');
+
+        portfolioIsotope.isotope({
+          filter: filterValue
+        });
+        aos_init();
+      });
+
+      $('.portfolio-container img').on('load', function() {
+        portfolioIsotope.isotope('layout');
+      });
+    }
+
+    if ($.fn.venobox && $('.venobox').length) {
+      $('.venobox').venobox();
+    }
+  });
+
+  // Portfolio details carousel (guarded)
+  if ($.fn.owlCarousel && $(".portfolio-details-carousel").length) {
+    $(".portfolio-details-carousel").owlCarousel({
+      autoplay: true,
+      dots: true,
+      loop: true,
+      items: 1
+    });
+  }
+
+  // Init AOS (guarded)
+  function aos_init() {
+    if (typeof AOS !== 'undefined') {
+      AOS.init({
+        duration: 1000,
+        once: true
+      });
+    }
+  }
+  aos_init();
+  onWindowLoad(function() {
     aos_init();
   });
 
